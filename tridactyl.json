@@ -1,0 +1,7 @@
+{
+    "name": "tridactyl",
+    "description": "Tridactyl native command handler",
+    "path": "/home/geo/bin/tridactyl_native_messenger",
+    "type": "stdio",
+    "allowed_extensions": ["tridactyl.vim@cmcaine.co.uk"]
+}
